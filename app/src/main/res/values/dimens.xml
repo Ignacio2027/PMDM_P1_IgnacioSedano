@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="margen">24dp</dimen>
+    <dimen name="espacio">16dp</dimen>
+    <dimen name="alto_minimo">48dp</dimen>
+    <dimen name="texto_titulo">28sp</dimen>
+    <dimen name="texto_normal">18sp</dimen>
+</resources>

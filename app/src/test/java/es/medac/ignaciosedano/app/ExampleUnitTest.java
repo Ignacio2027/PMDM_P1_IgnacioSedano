@@ -1,4 +1,4 @@
-package com.medac.ignaciosedano.app;
+package es.medac.ignaciosedano.app;
 
 import org.junit.Test;
 

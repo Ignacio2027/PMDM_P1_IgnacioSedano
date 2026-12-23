@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">PMDM_P1_IgnacioSedano</string>
+    <string name="app_name">PachangaApp</string>
+    <string name="titulo_partido">Próximo partido</string>
+    <string name="fecha_partido">Sábado, 18:00</string>
+    <string name="campo_partido">Campo municipal</string>
+    <string name="plazas_libres">Plazas libres: %1$s</string>
+    <string name="etiqueta_nombre">Tu nombre</string>
+    <string name="etiqueta_posicion">Elige tu posición</string>
+    <string name="boton_apuntarme">Apuntarme</string>
+
+    <string-array name="posiciones">
+        <item>Portero</item>
+        <item>Defensa</item>
+        <item>Centrocampista</item>
+        <item>Delantero</item>
+    </string-array>
 </resources>

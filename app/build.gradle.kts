@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.medac.ignaciosedano.app"
+    namespace = "es.medac.ignaciosedano.app"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.medac.ignaciosedano.app"
+        applicationId = "es.medac.ignaciosedano.app"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
