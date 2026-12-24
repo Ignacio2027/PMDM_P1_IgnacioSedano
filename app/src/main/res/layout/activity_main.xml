@@ -11,29 +11,29 @@
         android:padding="@dimen/margen">
 
         <TextView
+            style="@style/TextoTitulo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_partido"
-            android:textSize="@dimen/texto_titulo" />
+            android:text="@string/titulo_partido" />
 
         <TextView
+            style="@style/TextoInfo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/espacio"
-            android:text="@string/fecha_partido"
-            android:textSize="@dimen/texto_normal" />
+            android:text="@string/fecha_partido" />
 
         <TextView
+            style="@style/TextoInfo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/campo_partido"
-            android:textSize="@dimen/texto_normal" />
+            android:text="@string/campo_partido" />
 
         <TextView
             android:id="@+id/texto_plazas"
+            style="@style/TextoInfo"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:textSize="@dimen/texto_normal" />
+            android:layout_height="wrap_content" />
 
         <EditText
             android:layout_width="match_parent"
@@ -45,6 +45,7 @@
             android:autofillHints="name" />
 
         <TextView
+            style="@style/TextoInfo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/espacio"
@@ -57,10 +58,10 @@
             android:entries="@array/posiciones" />
 
         <Button
+            style="@style/BotonPrincipal"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/espacio"
-            android:minHeight="@dimen/alto_minimo"
             android:text="@string/boton_apuntarme" />
     </LinearLayout>
 </ScrollView>
