@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PachangaApp</string>
+    <string name="titulo_partido">Next match</string>
+    <string name="fecha_partido">Saturday, 6:00 PM</string>
+    <string name="campo_partido">Municipal pitch</string>
+    <string name="plazas_libres">Spots left: %1$s</string>
+    <string name="etiqueta_nombre">Your name</string>
+    <string name="etiqueta_posicion">Choose your position</string>
+    <string name="boton_apuntarme">Join match</string>
+    <string name="desc_balon">Football</string>
+    <string name="desc_campo">Football pitch</string>
+
+    <string-array name="posiciones">
+        <item>Goalkeeper</item>
+        <item>Defender</item>
+        <item>Midfielder</item>
+        <item>Forward</item>
+    </string-array>
+</resources>
