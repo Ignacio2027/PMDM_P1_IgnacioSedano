@@ -4,4 +4,6 @@
     <dimen name="alto_minimo">48dp</dimen>
     <dimen name="texto_titulo">28sp</dimen>
     <dimen name="texto_normal">18sp</dimen>
+    <dimen name="alto_foto">160dp</dimen>
+    <dimen name="tamano_icono">48dp</dimen>
 </resources>

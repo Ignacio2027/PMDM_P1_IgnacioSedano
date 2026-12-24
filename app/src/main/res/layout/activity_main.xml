@@ -9,7 +9,19 @@
         android:layout_height="wrap_content"
         android:orientation="vertical"
         android:padding="@dimen/margen">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/alto_foto"
+            android:scaleType="centerCrop"
+            android:src="@drawable/foto_campo"
+            android:contentDescription="@string/desc_campo" />
 
+        <ImageView
+            android:layout_width="@dimen/tamano_icono"
+            android:layout_height="@dimen/tamano_icono"
+            android:layout_marginTop="@dimen/espacio"
+            android:src="@drawable/baseline_sports_soccer_24"
+            android:contentDescription="@string/desc_balon" />
         <TextView
             style="@style/TextoTitulo"
             android:layout_width="wrap_content"

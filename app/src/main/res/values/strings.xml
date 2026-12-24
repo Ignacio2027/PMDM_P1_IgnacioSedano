@@ -14,4 +14,6 @@
         <item>Centrocampista</item>
         <item>Delantero</item>
     </string-array>
+    <string name="desc_balon">Balón de fútbol</string>
+    <string name="desc_campo">Campo de fútbol</string>
 </resources>
