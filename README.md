@@ -7,10 +7,6 @@ App Android para organizar partidos de fútbol entre amigos. Muestra la fecha, e
 |---|---|
 | ![Español](docs/capturas/app_es.png) | ![Inglés](docs/capturas/app_en.png) |
 
-### Tablet
-![Tablet](docs/capturas/tablet.png)
-
-
 ## Cómo ejecutarla
 1. Clonar el repositorio.
 2. Abrir la carpeta en Android Studio y esperar a Gradle.
